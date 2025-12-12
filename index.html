@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Portfolio | Design & Video</title>
+    <style>
+        /* --- CSS STYLES (Dark Mode Theme) --- */
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --accent: #bb86fc; /* CHANGE THIS HEX CODE FOR A NEW COLOR! */
+            --text-main: #e0e0e0;
+            --text-muted: #a0a0a0;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--accent); letter-spacing: 1px;}
+        .nav-links a { color: var(--text-main); text-decoration: none; margin-left: 20px; font-size: 0.9rem;}
+        .nav-links a:hover { color: var(--accent); }
+
+        /* Hero Section */
+        .hero {
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            background: radial-gradient(circle at center, #2c2c2c 0%, #121212 70%);
+        }
+        .hero h1 { font-size: 3.5rem; margin: 0; line-height: 1.2; }
+        .hero h1 span { color: var(--accent); }
+        .hero p { color: var(--text-muted); font-size: 1.2rem; max-width: 600px; margin-top: 15px; }
+        .btn {
+            margin-top: 30px;
+            padding: 12px 30px;
+            background: transparent;
+            border: 2px solid var(--accent);
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .btn:hover { background: var(--accent); color: #121212; }
+
+        /* Section Styling */
+        section { max-width: 1100px; margin: 0 auto; padding: 80px 20px; }
+        h2 { border-left: 5px solid var(--accent); padding-left: 15px; margin-bottom: 30px; }
+
+        /* About Section Custom Styling */
+        .about-text {
+            text-align: center; 
+            max-width: 700px; 
+            margin: 0 auto; 
+            color: var(--text-muted);
+        }
+
+        /* Skills Split */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+        .skill-box h3 { color: var(--accent); margin-bottom: 15px; }
+        .skill-list { list-style: none; padding: 0; }
+        .skill-list li { 
+            background: var(--card-bg); 
+            margin-bottom: 10px; 
+            padding: 10px 15px; 
+            border-radius: 4px; 
+            border-left: 3px solid #333;
+        }
+
+        /* Portfolio Grid */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .project-card {
+            background: var(--card-bg);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+        .project-card:hover { transform: translateY(-5px); }
+        .placeholder-img {
+            width: 100%;
+            height: 200px;
+            background-color: #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            font-weight: bold;
+            font-size: 0.8rem;
+        }
+        .card-info { padding: 20px; }
+        .tag { 
+            font-size: 0.75rem; 
+            background: #333; 
+            padding: 4px 8px; 
+            border-radius: 4px; 
+            margin-right: 5px; 
+            color: var(--accent);
+        }
+
+        /* Footer */
+        footer { text-align: center; padding: 40px; color: var(--text-muted); font-size: 0.9rem; border-top: 1px solid #333;}
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">PORTFOLIO.</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#work">My Work</a>
+            <a href="mailto:your-njambisheery@gmail.com">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Designing for Web.<br><span>Editing for Motion.</span></h1>
+        <p>Hi, I'm [Sheery Njambi]. I combine code and video to tell compelling digital stories.</p>
+        <a href="#work" class="btn">View My Projects</a>
+    </header>
+
+    <section id="about">
+        <h2>About My Journey</h2>
+        <p class="about-text">
+            I am a passionate digital creator currently building a foundation in **Web Design** and **Video Editing**. My approach is hands-on: I am actively learning modern HTML and CSS structures to build responsive interfaces, while also mastering the principles of visual pacing and sound design in motion. This portfolio represents my commitment to mastering technical skills and transforming creative concepts into functional, compelling digital experiences. I am seeking opportunities to grow and apply what I learn every day.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skillset</h2>
+        <div class="skills-container">
+            <div class="skill-box">
+                <h3>Web Design</h3>
+                <p style="color: #a0a0a0; margin-bottom: 20px;">Creating clean, responsive layouts.</p>
+                <ul class="skill-list">
+                    <li>HTML5 & CSS3 Structure</li>
+                    <li>Responsive / Mobile-First Design</li>
+                    <li>Basic JavaScript Interactions</li>
+                    <li>UI/UX Principles</li>
+                </ul>
+            </div>
+
+            <div class="skill-box">
+                <h3>Video Editing</h3>
+                <p style="color: #a0a0a0; margin-bottom: 20px;">Cutting, pacing, and color grading footage.</p>
+                <ul class="skill-list">
+                    <li>Cutting & Assembly</li>
+                    <li>Color Correction</li>
+                    <li>Audio Syncing & Sound Design</li>
+                    <li>Transitions & Effects</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="work">
+        <h2>Selected Projects</h2>
+        <p style="margin-bottom: 30px; color: #a0a0a0;">Here are a few things I've been working on to sharpen my skills.</p>
+        
+        <div class="gallery">
+            
+            <div class="project-card">
+                <div class="placeholder-img">WEB PROJECT SCREENSHOT</div>
+                <div class="card-info">
+                    <span class="tag">WEB DESIGN</span>
+                    <span class="tag">HTML/CSS</span>
+                    <h3>Personal Portfolio V1</h3>
+                    <p>I designed and coded this portfolio from scratch to practice CSS Grid and dark mode aesthetics. It proves my foundational understanding of web structure and presentation.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="placeholder-img">VIDEO THUMBNAIL (LINK TO YOUTUBE/VIMEO)</div>
+                <div class="card-info">
+                    <span class="tag">VIDEO EDITING</span>
+                    <span class="tag">PACING</span>
+                    <h3>High-Energy Travel Reel</h3>
+                    <p>
+                        A 30-second montage created to practice **rhythmic editing**. The key goal was syncing every clip transition and visual beat precisely with the musical score's tempo (BPM), ensuring a high-impact, engaging pace and demonstrating strong attention to detail in sound and visual timing.
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="placeholder-img">WEB DESIGN MOCKUP</div>
+                <div class="card-info">
+                    <span class="tag">WEB DESIGN</span>
+                    <span class="tag">RESPONSIVENESS</span>
+                    <h3>Local Business Landing Page Mockup</h3>
+                    <p>
+                        A simple, single-page website built for a fictional local coffee shop. This project focused heavily on **semantic HTML** structuring and **CSS Flexbox** to manage layout. The main challenge was ensuring the design was fully **responsive**, adapting gracefully for both mobile screens and large desktops.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+<section id="contact">
+        <h2>Get In Touch</h2>
+        <p class="about-text" style="margin-bottom: 30px;">
+            Have a project idea, a question, or just want to connect? Send me a message!
+        </p>
+        
+        <form action="YOUR_FORM_SERVICE_URL" method="POST" class="contact-form">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="Name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="Email" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message" name="Message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn submit-btn">Send Message</button>
+        </form>
+        </section>
+
+    <style>
+        /* ... previous styles ... */
+
+        /* CONTACT FORM STYLES */
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .contact-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: var(--text-main);
+        }
+        .contact-form input[type="text"],
+        .contact-form input[type="email"],
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #333;
+            background: #252525;
+            color: var(--text-main);
+            border-radius: 4px;
+            box-sizing: border-box; /* Ensures padding doesn't widen the input */
+        }
+        .contact-form textarea {
+            resize: vertical;
+        }
+        .submit-btn {
+            width: 100%;
+            border: none;
+            cursor: pointer;
+            padding: 15px;
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+    </style>
+    <footer>
+        <p>Connect with me via email at <br> <strong style="color:var(--text-main)">your-njambisheery@gmail.com</strong></p>
+        <br>
+        <p>Created by [Sheery Njambi] &copy; 2025</p>
+    </footer>
+
+</body>
+</html>
